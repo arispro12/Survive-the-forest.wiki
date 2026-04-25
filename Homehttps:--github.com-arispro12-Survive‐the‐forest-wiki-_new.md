@@ -1,5 +1,5 @@
 #_** Welcome to the Survive the forest wiki!**_
-## _Here is all the documentation of our game !_
+## _Here is all the documentation of our game !!_
 You can contribute by creating pages as the development continues.
 Rules:
 # 1
